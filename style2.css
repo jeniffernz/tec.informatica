@@ -1,0 +1,27 @@
+body {
+    background-color: #d15f028f;
+    color: #d15f028f;
+    font-size: 1.3rem;
+}
+body {
+    display: block;
+    margin: 8px;
+}
+img {
+    height: 250px;
+    width: 200px;
+}
+div {
+    background-color: rgba(244, 135, 135, 0.67);
+    text-align: center;
+    margin: 100px;
+    padding: 20px;
+    outline: auto;
+    outline-color: beige;
+}
+h2 {
+    color: rgb(255, 255, 255);
+    display: block;
+    font-size: 2em;
+    font-family: Arial;
+}

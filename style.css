@@ -1,0 +1,44 @@
+.hidden {
+    display: none;
+}
+div {
+    background-color: rgba(244, 135, 135, 0.67);
+    text-align: center;
+    margin: 100px;
+    padding: 20px;
+    outline: auto;
+    outline-color: beige;
+}
+h2 {
+    color: rgb(255, 255, 255);
+    display: block;
+    font-size: 2em;
+    font-family: Arial;
+}
+body {
+    background-color: #d15f028f;
+    color: #d15f028f;
+    font-size: 1.3rem;
+}
+body {
+    display: block;
+    margin: 8px;
+}
+#loginBtn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dd6262b4; 
+    color: white; 
+    cursor: pointer; 
+    border-radius: 5px;
+    outline: 0 none;
+    text-decoration: none;
+    font-family: Arial;
+    outline: auto;
+    outline-color: beige;
+    
+}
+#loginBtn:hover {
+    background-color: #da4949d2; 
+}
+

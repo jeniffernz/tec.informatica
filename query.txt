@@ -1,0 +1,20 @@
+/*
+-- 1--
+π nome,departamento (EMPREGADOS)
+*/
+/*
+-- 2 --
+π matricula, nome, salario (EMPREGADOS)
+*/
+/*
+-- 4 --
+π matricula, nome (σ salario > 35000 (EMPREGADOS))
+*/
+/*
+-- 3 --
+σ nomeDepto = 'Recursos-Humanos' and departamento = numDepto (EMPREGADOS ⨯ DEPARTAMENTO)
+*/
+
+-- π nome, salario (σ nomeDepto = 'Recursos-Humanos' (EMPREGADOS ⨝ departamento = numDepto DEPARTAMENTO))
+
+-- π nome, salario (σ departamento = numDepto and nomeDepto = 'Recursos-Humanos' (EMPREGADOS ⨯ DEPARTAMENTO))
